@@ -26,12 +26,14 @@ Open **Settings** and find **Startup** in the middle column.
 ## Update FlightDeck88
 
 1. Open **Settings**, scroll to the bottom, and select **About FlightDeck88**. Select **Download latest version**.
-2. Download the Windows ZIP from **Assets** on the release page and extract it. If you are switching folders and use **Start at sign-in**, turn that setting off in the old copy before you exit.
-3. Exit the old copy from the notification area and run `FlightDeck88.App.exe` from the new files. Re-enable **Start at sign-in** if you turned it off.
+2. Download the Windows MSI from **Assets** on the release page. Exit FlightDeck88 from the notification area before installing it.
+3. Run the MSI and select the same installation scope as before. It replaces the older installed version. To change scopes, first disable **Start at sign-in** and uninstall the old copy from Windows Settings, then install the new one and re-enable startup if desired.
+
+If you are moving from an older ZIP copy, disable **Start at sign-in** in that copy before exiting it. Install the MSI, then re-enable startup in the installed copy if desired.
 
 FlightDeck88 keeps settings and cache under `%LOCALAPPDATA%\FlightDeck88`, separate from the application files. The new copy uses your saved settings.
 
-![About FlightDeck88 with the installed version and Download latest version link](screenshots/about.png)
+![About FlightDeck88 with the installed version and Download latest version link](../screenshots/about.png)
 
 *About shows your installed version and opens the release page in your browser.*
 

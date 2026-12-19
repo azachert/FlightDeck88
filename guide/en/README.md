@@ -1,10 +1,12 @@
-<img src="flightdeck88-logo.png" alt="FlightDeck88 logo" width="72">
+<img src="../flightdeck88-logo.png" alt="FlightDeck88 logo" width="72">
 
 # FlightDeck88 documentation
 
+**English** · [Polski](../pl/README.md) · [简体中文](../zh-Hans/README.md)
+
 FlightDeck88 combines PC performance and nearby aircraft in one Windows dashboard. You can see system load, temperatures, and memory use alongside aircraft routes, speed, altitude, and distance. Choose your own background and colors to suit your setup.
 
-![FlightDeck88 for Windows showing PC performance and three nearby aircraft](screenshots/dashboard-overview.png)
+![FlightDeck88 for Windows showing PC performance and three nearby aircraft](../screenshots/dashboard-overview.png)
 
 *The FlightDeck88 dashboard with sample PC readings and aircraft data.*
 

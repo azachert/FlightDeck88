@@ -14,7 +14,7 @@ The reference point is the center of the flight search. On first launch, FlightD
 | A point on the map | Select **Map location**, then click the map to set the point. Use **+** and **−** to zoom. |
 | Geographic coordinates | Select **Map location**. Enter latitude and longitude in decimal degrees, separated by a comma. Select **Show** or press **Enter**. You can use coordinates even when map tiles are unavailable. |
 
-![Map location selected with example coordinates and the Show button](screenshots/reference-point.png)
+![Map location selected with example coordinates and the Show button](../screenshots/reference-point.png)
 
 *Enter latitude first, then longitude. A minus sign indicates south or west.*
 
@@ -42,6 +42,6 @@ Under **Settings** → **Flight data**, select **Test alert** next to **7x00 ale
 
 The test works without a reference point, an FR24 token, or a connected display.
 
-![FlightDeck88 displaying three sample aircraft with a highlighted 7700 alert](screenshots/test-alert.png)
+![FlightDeck88 displaying three sample aircraft with a highlighted 7700 alert](../screenshots/test-alert.png)
 
 *The **TEST** status identifies the sample data. The red row shows the simulated emergency.*

@@ -16,7 +16,7 @@ The Windows preview shows the dashboard as it appears on the TURZX. Use it to ch
 
 Open **Settings** below the preview and find **Appearance and display**. Scroll down if the lower settings are outside the window.
 
-![Expanded Settings with appearance controls on the left, flight data and startup in the middle, and the reference point on the right](screenshots/settings.png)
+![Expanded Settings with appearance controls on the left, flight data and startup in the middle, and the reference point on the right](../screenshots/settings.png)
 
 *The appearance controls are in the left column of the expanded Settings.*
 

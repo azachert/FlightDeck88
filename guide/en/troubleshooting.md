@@ -6,7 +6,7 @@ Use the symptom or message shown in FlightDeck88 to find the next step.
 
 ## App launch
 
-**Windows asks for .NET, or the app does not open.** Verify that the [.NET 10 Desktop Runtime for Windows x64](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) is installed. Extract the entire release ZIP, run `FlightDeck88.App.exe` from the extracted folder, and approve the administrator prompt.
+**Windows asks for .NET, or the app does not open.** Install the [.NET 10 Desktop Runtime for Windows x64](https://dotnet.microsoft.com/en-us/download/dotnet/10.0), then rerun the installer if necessary. Open FlightDeck88 from the Start menu and approve the administrator prompt.
 
 **The window disappeared.** Check the Windows notification area and **Show hidden icons**. Right-click the FlightDeck88 icon and select **Open FlightDeck88**.
 
