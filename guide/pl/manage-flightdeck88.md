@@ -8,6 +8,8 @@ Skonfiguruj uruchamianie i pracę w tle, aktualizuj aplikację lub przywróć us
 
 Otwórz **Ustawienia** i znajdź sekcję **Uruchamianie** w środkowej kolumnie.
 
+Przy pierwszym uruchomieniu wszystkie trzy opcje są domyślnie włączone. Możesz je wyłączyć w ustawieniach. Podczas aktualizacji zapisane ustawienia zostają zachowane.
+
 | Ustawienie | Działanie |
 | --- | --- |
 | **Uruchamiaj po zalogowaniu** | Uruchamia FlightDeck88 po zalogowaniu do Windows. |
@@ -40,5 +42,7 @@ FlightDeck88 przechowuje ustawienia i pamięć podręczną w `%LOCALAPPDATA%\Fli
 ## Przywracanie ustawień domyślnych
 
 Otwórz **Ustawienia**, przewiń na dół i wybierz **Przywróć domyślne**. Spowoduje to zresetowanie konfiguracji, w tym tła, kolorów i zapisanego punktu odniesienia. FlightDeck88 może wtedy ponownie spróbować wykryć lokalizację.
+
+Przywrócenie ustawień domyślnych włącza też wszystkie trzy opcje uruchamiania, w tym **Uruchamiaj po zalogowaniu**.
 
 Jeśli nadal nie można wczytać ustawień, zobacz [Naprawa błędu ustawień](troubleshooting.md#naprawa-błędu-ustawień).

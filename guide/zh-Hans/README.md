@@ -24,4 +24,4 @@ FlightDeck88 在同一个 Windows 仪表板上显示电脑运行状态和附近�
 | [管理 FlightDeck88](manage-flightdeck88.md) | 设置自动启动，使用 Windows 通知区域，更新应用以及恢复默认设置。 |
 | [故障排除](troubleshooting.md) | 解决启动、USB 连接、传感器读数和航班数据问题。 |
 
-本指南适用于 FlightDeck88 **0.9.0**。截图中的界面为英文。
+本指南适用于 FlightDeck88 **0.9.1**。截图中的界面为英文。

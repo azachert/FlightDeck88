@@ -24,4 +24,4 @@ Use the dashboard in the Windows preview or connect a **TURZX 8.8-inch Rev C USB
 | [Manage FlightDeck88](manage-flightdeck88.md) | Set up automatic startup, use the Windows notification area, update the app, and restore defaults. |
 | [Troubleshoot](troubleshooting.md) | Resolve launch, USB connection, sensor, and flight data issues. |
 
-This guide covers FlightDeck88 **0.9.0**. Screenshots show the English interface.
+This guide covers FlightDeck88 **0.9.1**. Screenshots show the English interface.

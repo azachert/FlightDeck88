@@ -24,4 +24,4 @@ Korzystaj z panelu w podglądzie Windows lub wyświetl go na **ekranie USB TURZX
 | [Zarządzanie FlightDeck88](manage-flightdeck88.md) | Skonfiguruj autostart, korzystaj z obszaru powiadomień Windows, aktualizuj aplikację i przywracaj ustawienia domyślne. |
 | [Rozwiązywanie problemów](troubleshooting.md) | Rozwiąż problemy z uruchamianiem aplikacji, połączeniem USB, odczytami czujników i danymi lotniczymi. |
 
-Poradnik dotyczy FlightDeck88 **0.9.0**. Zrzuty ekranu pokazują interfejs w języku angielskim.
+Poradnik dotyczy FlightDeck88 **0.9.1**. Zrzuty ekranu pokazują interfejs w języku angielskim.

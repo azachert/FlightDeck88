@@ -8,6 +8,8 @@ Control when FlightDeck88 starts, how it runs in the background, and how you upd
 
 Open **Settings** and find **Startup** in the middle column.
 
+On a first start, all three startup options are enabled by default. You can turn them off in Settings. Existing saved settings are retained when updating.
+
 | Setting | What it does |
 | --- | --- |
 | **Start at sign-in** | Launches FlightDeck88 when you sign in to Windows. |
@@ -40,5 +42,7 @@ FlightDeck88 keeps settings and cache under `%LOCALAPPDATA%\FlightDeck88`, separ
 ## Restore defaults
 
 Open **Settings**, scroll to the bottom, and select **Restore defaults**. This resets the configuration, including your background, colors, and saved reference point. FlightDeck88 may then try to detect your location again.
+
+Restoring defaults also enables all three startup options, including **Start at sign-in**.
 
 If settings still fail to load, see [Recover from a settings error](troubleshooting.md#recover-from-a-settings-error).
