@@ -1,8 +1,0 @@
-FlightDeck88 - product components and licenses
-
-LibreHardwareMonitor (planned optional CPU temperature monitoring component)
-License: Mozilla Public License 2.0 (MPL-2.0).
-Project and license: https://github.com/LibreHardwareMonitor/LibreHardwareMonitor
-MPL 2.0: https://www.mozilla.org/en-US/MPL/2.0/
-Third-party notices: https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/blob/master/THIRD-PARTY-NOTICES.txt
-The local optional distribution identifies itself as version 0.9.6. Its inclusion in a release and the provenance and notices for that exact build have not yet been verified. Before bundling, verify the exact source and distribution, provide the corresponding source and any MPL-covered modifications as required, retain applicable notices, and include the matching licenses and notices for all bundled third-party components.
