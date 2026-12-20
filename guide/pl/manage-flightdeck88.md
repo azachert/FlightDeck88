@@ -26,10 +26,10 @@ Otwórz **Ustawienia** i znajdź sekcję **Uruchamianie** w środkowej kolumnie.
 ## Aktualizacja FlightDeck88
 
 1. Otwórz **Ustawienia**, przewiń na dół i wybierz **O FlightDeck88**, a następnie **Pobierz najnowszą wersję**.
-2. Pobierz plik MSI dla Windows z sekcji **Assets** na stronie wydania. Przed instalacją zamknij FlightDeck88 z obszaru powiadomień.
-3. Uruchom plik MSI i wybierz ten sam zakres instalacji co poprzednio. Instalator zastąpi starszą wersję. Aby zmienić zakres, najpierw wyłącz **Uruchamiaj po zalogowaniu** i odinstaluj starą wersję w ustawieniach Windows. Zainstaluj nową wersję i w razie potrzeby ponownie włącz autostart.
+2. Pobierz instalator EXE dla Windows z sekcji **Assets** na stronie wydania. Przed instalacją zamknij FlightDeck88 z obszaru powiadomień.
+3. Uruchom instalator i wybierz ten sam zakres instalacji co poprzednio. Instalator zastąpi starszą wersję zainstalowaną przez Inno Setup. Aby zmienić zakres, najpierw wyłącz **Uruchamiaj po zalogowaniu** i odinstaluj starą wersję w ustawieniach Windows. Zainstaluj nową wersję i w razie potrzeby ponownie włącz autostart.
 
-Jeśli przechodzisz ze starszej wersji rozpakowanej z ZIP, wyłącz w niej **Uruchamiaj po zalogowaniu** przed zamknięciem aplikacji. Zainstaluj wersję z pliku MSI i w razie potrzeby ponownie włącz autostart.
+Jeśli przechodzisz ze starszej wersji MSI lub ZIP, wyłącz w niej **Uruchamiaj po zalogowaniu** przed zamknięciem aplikacji. Wersję MSI odinstaluj najpierw w ustawieniach Windows. Następnie zainstaluj nową wersję i w razie potrzeby ponownie włącz autostart.
 
 FlightDeck88 przechowuje ustawienia i pamięć podręczną w `%LOCALAPPDATA%\FlightDeck88`, osobno od plików aplikacji. Nowa wersja korzysta z zapisanych ustawień.
 

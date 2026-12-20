@@ -20,8 +20,8 @@ Zainstaluj FlightDeck88, otwórz podgląd w Windows i podłącz ekran TURZX.
 ## Instalacja FlightDeck88
 
 1. Zainstaluj [.NET 10 Desktop Runtime dla Windows x64](https://dotnet.microsoft.com/en-us/download/dotnet/10.0), jeśli jeszcze go nie masz.
-2. Otwórz stronę [najnowszego wydania FlightDeck88](https://github.com/azachert/FlightDeck88/releases/latest). W sekcji **Assets** pobierz i otwórz plik `FlightDeck88-<version>-win-x64.msi`.
-3. Wybierz **Only me** (tylko dla mnie) lub **Everyone who uses this computer** (dla wszystkich użytkowników tego komputera). Instalacja dla wszystkich wymaga zgody administratora. Domyślne foldery to odpowiednio `%LOCALAPPDATA%\Programs\FlightDeck88` i `C:\Program Files\FlightDeck88`.
+2. Otwórz stronę [najnowszego wydania FlightDeck88](https://github.com/azachert/FlightDeck88/releases/latest). W sekcji **Assets** pobierz i otwórz plik `FlightDeck88-<version>-win-x64-setup.exe`.
+3. Wybierz **Zainstaluj dla bieżącego użytkownika** lub **Zainstaluj dla wszystkich użytkowników**. Instalacja dla wszystkich wymaga zgody administratora. Domyślne foldery to odpowiednio `%LOCALAPPDATA%\Programs\FlightDeck88` i `C:\Program Files\FlightDeck88`.
 4. Otwórz **FlightDeck88** z menu Start i zaakceptuj monit Windows o uprawnienia administratora.
 
 Użyj strzałek na pasku tytułu, aby znaleźć i wybrać **Polski**. FlightDeck88 zapamięta ten wybór.

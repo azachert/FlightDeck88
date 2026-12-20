@@ -19,10 +19,13 @@ FlightDeck88 is free for personal use. Business use requires prior approval. [Fl
 <details>
 <summary>Repository maintenance</summary>
 
+- Prepare documentation for an upcoming version on `release/<version>`, matching the branch in `FlightDeck88.Sources`.
+- Correct the currently published guide on `update/<version>`, using the published application version. Guide corrections can be merged without a new installer or GitHub release.
+- Merge versioned changes to the default branch by pull request in each affected repository. The shared `maintain-user-guide` skill is in `FlightDeck88.Sources/.agents/skills/`.
 - Keep each complete translation in `guide/<app-locale>/` with its own `README.md` and topic pages. Add published translations to the language links at the top of the guide landing pages.
 - Keep the default English landing page in `guide/README.md` in sync with `guide/en/README.md`.
 - Store the shared English screenshots in `guide/screenshots/` and link to them from every translation.
-- Keep release notes in `release-notes/` and store final, versioned release MSIs in `releases/`.
+- Keep release notes in `release-notes/` and store final, versioned Windows installers in `releases/`.
 - Keep this folder curated. Do not store source code, build output, caches, logs, temporary files, or working artwork here.
 - Include the required license notices when preparing each release.
 

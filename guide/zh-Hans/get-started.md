@@ -20,8 +20,8 @@
 ## 安装 FlightDeck88
 
 1. 如果尚未安装，请安装[适用于 Windows x64 的 .NET 10 桌面运行时](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)。
-2. 打开 [FlightDeck88 最新发行版](https://github.com/azachert/FlightDeck88/releases/latest)。在 **Assets** 下下载并打开 `FlightDeck88-<version>-win-x64.msi`。
-3. 选择 **Only me**（仅为当前用户安装）或 **Everyone who uses this computer**（为此电脑的所有用户安装）。为所有用户安装需要管理员批准。默认安装目录分别是 `%LOCALAPPDATA%\Programs\FlightDeck88` 和 `C:\Program Files\FlightDeck88`。
+2. 打开 [FlightDeck88 最新发行版](https://github.com/azachert/FlightDeck88/releases/latest)。在 **Assets** 下下载并打开 `FlightDeck88-<version>-win-x64-setup.exe`。
+3. 选择 **仅为我安装** 或 **为所有用户安装**。为所有用户安装需要管理员批准。默认安装目录分别是 `%LOCALAPPDATA%\Programs\FlightDeck88` 和 `C:\Program Files\FlightDeck88`。
 4. 从 Windows 开始菜单打开 **FlightDeck88**，并在系统提示时确认授予管理员权限。
 
 用标题栏中的箭头找到并选择 **简体中文**。FlightDeck88 会记住你的选择。
