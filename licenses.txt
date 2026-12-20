@@ -1,0 +1,13 @@
+FlightDeck88 - product components and licenses
+
+Inno Setup 7.1.1: installer and uninstaller; Inno Setup License; copyright Jordan Russell and Martijn Laan; https://github.com/jrsoftware/issrc; license: docs/third-party-licenses/InnoSetup-LICENSE.txt.
+
+LibreHardwareMonitorLib 0.9.6: CPU and GPU sensor access; MPL-2.0; https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/tree/3d331e3370efb858411f19511373eff65a218701
+PawnIO.Modules 0.1.6: modules embedded in LibreHardwareMonitorLib; LGPL-2.1; https://github.com/namazso/PawnIO.Modules/tree/0.1.6
+BlackSharp.Core 1.0.7, DiskInfoToolkit 1.1.2 and RAMSPDToolkit-NDD 1.4.2: LibreHardwareMonitor dependencies; MPL-2.0; copyright Florian K.; see LICENSE.md for exact corresponding source links.
+HidSharp 2.6.4: LibreHardwareMonitor dependency; Apache-2.0; copyright 2010-2025 James F. Bellinger; https://software.seekye.com/hidsharp
+Mono.Posix.NETStandard 1.0.0: LibreHardwareMonitor dependency; MIT and applicable BSD notices; https://github.com/mono/mono
+System.IO.FileSystem.AccessControl 5.0.0: dependency; MIT; https://github.com/dotnet/runtime
+System.IO.Ports 10.0.3 and System.Management 10.0.2: device and Windows integration; MIT; https://github.com/dotnet/runtime
+
+See LICENSE.md and docs/third-party-licenses/ for complete notices and license texts. Include these files with distributions and provide corresponding source for the MPL and LGPL components. Before each release, verify this inventory against the actual published package, including runtime assets and all required notices.
